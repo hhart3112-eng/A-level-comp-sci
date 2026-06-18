@@ -1,0 +1,1503 @@
+Aberdeen
+Milltimber
+Peterculter
+Laurencekirk
+Banchory
+WESTHILL
+ALFORD
+Aboyne
+Ballater
+Strathdon
+Ballindalloch
+Aberlour
+Stonehaven
+ELLON
+Peterhead
+Fraserburgh
+MACDUFF
+BANFF
+Inverurie
+Insch
+Turriff
+Huntly
+KEITH
+Buckie
+ST. ALBANS
+Harpenden
+Welwyn
+Welwyn Garden City
+HATFIELD
+Birmingham
+Alcester
+Bromsgrove
+Halesowen
+Cradley Heath
+Rowley Regis
+Smethwick
+OLDBURY
+West Bromwich
+Sutton Coldfield
+TAMWORTH
+STUDLEY
+Solihull
+Henley-in-Arden
+Redditch
+BATH
+Radstock
+Shepton Mallet
+WELLS
+Glastonbury
+Castle Cary
+Templecombe
+Wincanton
+Bruton
+Frome
+Warminster
+WESTBURY
+Trowbridge
+BRADFORD-ON-AVON
+STREET
+Yeovil
+Blackburn
+Darwen
+Rossendale
+Accrington
+Clitheroe
+Colne
+NELSON
+Burnley
+Barnoldswick
+Bradford
+Bingley
+SHIPLEY
+Cleckheaton
+Keighley
+Skipton
+SETTLE
+BFPO
+Bournemouth
+Poole
+BROADSTONE
+Swanage
+WAREHAM
+WIMBORNE
+Ferndown
+CHRISTCHURCH
+Ringwood
+New Milton
+Verwood
+Bury
+Bolton
+Brighton
+Hove
+Henfield
+Hassocks
+Lewes
+NEWHAVEN
+Peacehaven
+Worthing
+LANCING
+Littlehampton
+Arundel
+Eastbourne
+Pevensey
+SEAFORD
+Polegate
+Hailsham
+Shoreham-by-Sea
+Steyning
+Bromley
+Keston
+Beckenham
+West Wickham
+Orpington
+Chislehurst
+Swanley
+Bristol
+Clevedon
+Weston-super-Mare
+Winscombe
+Axbridge
+CHEDDAR
+Wedmore
+Banwell
+Belfast
+Holywood
+BANGOR
+Donaghadee
+Newtownards
+BALLYNAHINCH
+DROMORE
+HILLSBOROUGH
+Lisburn
+CRUMLIN
+Downpatrick
+Castlewellan
+Banbridge
+NEWCASTLE
+Newry
+Newtownabbey
+Carrickfergus
+Ballyclare
+Larne
+ANTRIM
+Ballymena
+Magherafelt
+Maghera
+LONDONDERRY
+Limavady
+Coleraine
+Ballymoney
+BALLYCASTLE
+Portstewart
+Portrush
+Bushmills
+Armagh
+Craigavon
+CALEDON
+AUGHNACLOY
+Dungannon
+Enniskillen
+Fivemiletown
+Clogher
+Augher
+Omagh
+Cookstown
+Castlederg
+Strabane
+not applicableCARLISLE
+Wigton
+BRAMPTON
+ALSTON
+PENRITH
+KESWICK
+Cockermouth
+Workington
+Maryport
+Appleby-in-Westmorland
+Kirkby Stephen
+Ravenglass
+Holmrook
+Seascale
+Beckermet
+EGREMONT
+Cleator
+Moor Row
+Cleator Moor
+Frizington
+ST. BEES
+Whitehaven
+Cambridge
+ELY
+NEWMARKET
+HAVERHILL
+Saffron Walden
+Cardiff
+Bridgend
+Maesteg
+Porthcawl
+Pontypridd
+Porth
+Tonypandy
+Pentre
+Treorchy
+FERNDALE
+Aberdare
+MOUNTAIN ASH
+Treharris
+Merthyr Tydfil
+Llantwit Major
+BARRY
+Dinas Powys
+Penarth
+Cowbridge
+Pontyclun
+Bargoed
+Hengoed
+Caerphilly
+Chester
+Deeside
+Bagillt
+FLINT
+Buckley
+MOLD
+Holywell
+Birkenhead
+Prenton
+Wallasey
+WIRRAL
+Neston
+Ellesmere Port
+Burnham-on-Crouch
+Southminster
+Chelmsford
+Ingatestone
+ONGAR
+DUNMOW
+BRAINTREE
+Witham
+MALDON
+Billericay
+BRENTWOOD
+EPPING
+Harlow
+Sawbridgeworth
+Bishop's Stortford
+STANSTED
+Colchester
+BURES
+Halstead
+SUDBURY
+Manningtree
+Harwich
+Frinton-on-Sea
+WALTON ON THE NAZE
+Clacton-on-Sea
+Croydon
+South Croydon
+Caterham
+Whyteleafe
+Mitcham
+Coulsdon
+Warlingham
+Thornton Heath
+Kenley
+PURLEY
+Canterbury
+Whitstable
+HERNE BAY
+BIRCHINGTON
+Westgate-on-Sea
+Margate
+Broadstairs
+Ramsgate
+SANDWICH
+DEAL
+Dover
+Folkestone
+HYTHE
+Coventry
+Kenilworth
+Atherstone
+Nuneaton
+Bedworth
+RUGBY
+LEAMINGTON SPA
+Warwick
+Shipston-on-Stour
+Stratford-upon-Avon
+Southam
+Crewe
+Nantwich
+Tarporley
+Winsford
+Northwich
+Middlewich
+Sandbach
+Congleton
+Dartford
+Longfield
+Bexley
+Bexleyheath
+Welling
+Erith
+Greenhithe
+Swanscombe
+GRAVESEND
+Sidcup
+BELVEDERE
+Dundee
+Newport-on-Tay
+Tayport
+Carnoustie
+Forfar
+Kirriemuir
+Brechin
+MONTROSE
+Arbroath
+Derby
+MATLOCK
+RIPLEY
+ASHBOURNE
+Ilkeston
+Swadlincote
+BURTON-ON-TRENT
+Bakewell
+Alfreton
+Belper
+Heanor
+Dumfries
+THORNHILL
+Sanquhar
+Dalbeattie
+Kirkcudbright
+Castle Douglas
+Newton Stewart
+Stranraer
+Moffat
+Lockerbie
+ANNAN
+Langholm
+Canonbie
+GRETNA
+DURHAM
+CHESTER LE STREET
+HOUGHTON LE SPRING
+Consett
+STANLEY
+Darlington
+Shildon
+Newton Aycliffe
+Northallerton
+Bedale
+Hawes
+Leyburn
+Catterick Garrison
+RICHMOND
+Barnard Castle
+Bishop Auckland
+CROOK
+Spennymoor
+Ferryhill
+Doncaster
+Goole
+Scunthorpe
+Barton-upon-Humber
+BARROW-UPON-HUMBER
+Brigg
+GAINSBOROUGH
+Retford
+Grimsby
+Cleethorpes
+Barnetby
+ULCEBY
+Immingham
+DORCHESTER
+WEYMOUTH
+PORTLAND
+Bridport
+Lyme Regis
+Beaminster
+Sherborne
+Sturminster Newton
+Blandford Forum
+Dudley
+Tipton
+Brierley Hill
+Kingswinford
+Stourbridge
+Kidderminster
+Bewdley
+Stourport-on-Severn
+LONDON
+LONDON
+Edinburgh
+Balerno
+Currie
+Juniper Green
+Lasswade
+Bonnyrigg
+Loanhead
+Musselburgh
+Dalkeith
+Gorebridge
+ROSEWELL
+ROSLIN
+Penicuik
+KIRKNEWTON
+NEWBRIDGE
+Kirkliston
+South Queensferry
+Gullane
+Longniddry
+Prestonpans
+Tranent
+Humbie
+PATHHEAD
+HERIOT
+North Berwick
+East Linton
+HADDINGTON
+Dunbar
+Walkerburn
+Innerleithen
+Peebles
+West Linton
+Bathgate
+Linlithgow
+Bo'ness
+BROXBURN
+LIVINGSTON
+West Calder
+ENFIELD
+BARNET
+Potters Bar
+Waltham Cross
+WALTHAM ABBEY
+Broxbourne
+Hoddesdon
+Exeter
+Dawlish
+Exmouth
+Budleigh Salterton
+Sidmouth
+OTTERY ST. MARY
+SEATON
+Axminster
+Honiton
+Cullompton
+TIVERTON
+Crediton
+Chulmleigh
+Winkleigh
+North Tawton
+Okehampton
+Beaworthy
+HOLSWORTHY
+Bude
+COLYTON
+Barnstaple
+Braunton
+Ilfracombe
+Woolacombe
+Lynmouth
+Lynton
+South Molton
+Umberleigh
+TORRINGTON
+Bideford
+Falkirk
+Grangemouth
+Bonnybridge
+Larbert
+DENNY
+Stirling
+Alloa
+Clackmannan
+Menstrie
+ALVA
+Tillicoultry
+DOLLAR
+Dunblane
+Doune
+Callander
+Lochearnhead
+Crianlarich
+Killin
+Blackpool
+Thornton-Cleveleys
+Poulton-le-Fylde
+Fleetwood
+LYTHAM ST. ANNES
+Glasgow
+Clydebank
+Dumbarton
+ALEXANDRIA
+ARROCHAR
+Helensburgh
+Gloucester
+Stroud
+Cirencester
+Fairford
+Lechlade
+Tetbury
+BADMINTON
+STONEHOUSE
+Dursley
+Wotton-under-Edge
+BERKELEY
+Cinderford
+NEWNHAM
+Westbury-on-Severn
+BLAKENEY
+Lydney
+COLEFORD
+Drybrook
+Longhope
+Lydbrook
+Mitcheldean
+Ruardean
+Dymock
+Newent
+Tewkesbury
+Cheltenham
+Chipping Campden
+Moreton-in-Marsh
+Guildford
+Cranleigh
+Godalming
+Farnham
+Aldershot
+FARNBOROUGH
+Camberley
+Lightwater
+Bagshot
+Windlesham
+Woking
+Virginia Water
+Hindhead
+Haslemere
+Petworth
+Midhurst
+Liphook
+Petersfield
+Liss
+ALTON
+Bordon
+Yateley
+SANDHURST
+FLEET
+Guernsey
+Wembley
+HARROW
+Ruislip
+Pinner
+NORTHWOOD
+Stanmore
+Edgware
+Huddersfield
+Brighouse
+Holmfirth
+Harrogate
+Ripon
+Knaresborough
+Hemel Hempstead
+Berkhamsted
+Chesham
+Amersham
+CHALFONT ST. GILES
+Beaconsfield
+High Wycombe
+Great Missenden
+Aylesbury
+Princes Risborough
+Tring
+Hereford
+KINGTON
+Leominster
+Bromyard
+Ledbury
+Ross-on-Wye
+Stornoway
+ISLE OF LEWIS
+ISLE OF HARRIS
+ISLE OF SCALPAY
+ISLE OF NORTH UIST
+ISLE OF BENBECULA
+ISLE OF SOUTH UIST
+ISLE OF BARRA
+HULL
+Hessle
+North Ferriby
+BROUGH
+COTTINGHAM
+Beverley
+Hornsea
+Withernsea
+HALIFAX
+Elland
+Sowerby Bridge
+Hebden Bridge
+Ilford
+Chigwell
+Woodford Green
+Buckhurst Hill
+Loughton
+Barking
+Isle of Man
+Ipswich
+Felixstowe
+WOODBRIDGE
+Stowmarket
+Aldeburgh
+Leiston
+Saxmundham
+Southwold
+Halesworth
+HARLESTON
+Diss
+EYE
+Thetford
+BRANDON
+BURY ST. EDMUNDS
+Inverness
+Beauly
+Muir of Ord
+Dingwall
+Munlochy
+Avoch
+Fortrose
+Cromarty
+Nairn
+Strathpeffer
+Alness
+Invergordon
+Tain
+Gairloch
+Achnasheen
+Garve
+Ardgay
+Dornoch
+Ullapool
+Lairg
+Rogart
+ELGIN
+Lossiemouth
+Fochabers
+Forres
+KYLE
+ISLE OF SKYE
+Portree
+Plockton
+STROME FERRY
+STRATHCARRON
+Jersey
+Kilmarnock
+GALSTON
+Mauchline
+Ayr
+Prestwick
+Troon
+IRVINE
+Kilwinning
+Beith
+Newmilns
+Darvel
+Cumnock
+Maybole
+Stevenston
+Saltcoats
+Ardrossan
+West Kilbride
+DALRY
+Kilbirnie
+Girvan
+Isle of Arran
+ISLE OF CUMBRAE
+Largs
+Kingston upon Thames
+New Malden
+Worcester Park
+Surbiton
+Thames Ditton
+East Molesey
+West Molesey
+Chessington
+Esher
+COBHAM
+Walton-on-Thames
+Weybridge
+West Byfleet
+Addlestone
+Chertsey
+Epsom
+Tadworth
+Ashtead
+Leatherhead
+WICK
+Lybster
+Latheron
+Dunbeath
+BERRIEDALE
+Helmsdale
+Brora
+Golspie
+Kinbrace
+Halkirk
+Forsinard
+Thurso
+Kirkwall
+Stromness
+Orkney
+Kirkcaldy
+Burntisland
+Cowdenbeath
+Kelty
+Lochgelly
+Glenrothes
+LEVEN
+Anstruther
+Dunfermline
+Inverkeithing
+Kinross
+Cupar
+ST. ANDREWS
+Liverpool
+Bootle
+Prescot
+Ormskirk
+LANCASTER
+Morecambe
+Carnforth
+Milnthorpe
+Kendal
+Sedbergh
+Grange-over-Sands
+Ulverston
+Barrow-in-Furness
+Dalton-in-Furness
+Askam-in-Furness
+Kirkby-in-Furness
+Millom
+Broughton-in-Furness
+CONISTON
+Ambleside
+WINDERMERE
+Llandrindod Wells
+Builth Wells
+Brecon
+Llangammarch Wells
+Llanwrtyd Wells
+Rhayader
+KNIGHTON
+Presteigne
+Leicester
+Hinckley
+Loughborough
+Melton Mowbray
+Oakham
+Market Harborough
+Lutterworth
+WIGSTON
+Ashby-de-la-Zouch
+Coalville
+Ibstock
+Markfield
+Wrexham
+Ruthin
+Denbigh
+ST. ASAPH
+Rhyl
+Prestatyn
+Llangollen
+Corwen
+Abergele
+BALA
+Betws-y-Coed
+Dolwyddelan
+Llanrwst
+Trefriw
+Colwyn Bay
+Llandudno
+Conwy
+Llandudno Junction
+Llanfairfechan
+Penmaenmawr
+ABERDOVEY
+Tywyn
+Llwyngwril
+Fairbourne
+Arthog
+Dolgellau
+Blaenau Ffestiniog
+Barmouth
+TALYBONT
+Dyffryn Ardudwy
+Llanbedr
+Harlech
+Talsarnau
+Penrhyndeudraeth
+Porthmadog
+Garndolbenmaen
+Criccieth
+Pwllheli
+Caernarfon
+Y Felinheli
+BANGOR
+Beaumaris
+Menai Bridge
+Gaerwen
+Llanfairpwllgwyngyll
+Bodorgan
+TY CROES
+Rhosneigr
+Holyhead
+Rhosgoch
+Cemaes Bay
+Amlwch
+Penysarn
+DULAS
+LLANERCHYMEDD
+MOELFRE
+MARIANGLAS
+Tyn-y-Gongl
+Pentraeth
+Llanbedrgoch
+Llangefni
+BRYNTEG
+LINCOLN
+Market Rasen
+HORNCASTLE
+Woodhall Spa
+LOUTH
+Mablethorpe
+ALFORD
+Leeds
+Otley
+Wetherby
+Tadcaster
+Pudsey
+Ilkley
+Luton
+Dunstable
+Leighton Buzzard
+Manchester
+SALFORD
+SALE
+ROCHESTER
+CHATHAM
+Aylesford
+Snodland
+West Malling
+GILLINGHAM
+Sittingbourne
+Queenborough
+Sheerness
+Faversham
+Maidstone
+Milton Keynes
+Newport Pagnell
+Buckingham
+Bedford
+OLNEY
+Motherwell
+Wishaw
+HAMILTON
+Bellshill
+Coatbridge
+AIRDRIE
+Shotts
+Carluke
+Larkhall
+Strathaven
+Lanark
+BIGGAR
+LONDON
+Newcastle upon Tyne
+Gateshead
+Blaydon-on-Tyne
+Bedlington
+Cramlington
+BLYTH
+Whitley Bay
+Wallsend
+North Shields
+Hebburn
+Jarrow
+South Shields
+Boldon Colliery
+East Boldon
+WASHINGTON
+Rowlands Gill
+RYTON
+Wylam
+Prudhoe
+Stocksfield
+Riding Mill
+Corbridge
+Hexham
+Haltwhistle
+MORPETH
+Choppington
+Ashington
+Newbiggin-by-the-Sea
+Alnwick
+Bamburgh
+Chathill
+Seahouses
+BELFORD
+Wooler
+Nottingham
+Sutton-in-Ashfield
+Mansfield
+NEWARK
+SOUTHWELL
+Grantham
+Sleaford
+Northampton
+Wellingborough
+Rushden
+Daventry
+Towcester
+Brackley
+Kettering
+Corby
+Pontypool
+Abergavenny
+Crickhowell
+NEWPORT
+BLACKWOOD
+Abertillery
+Usk
+Chepstow
+Tredegar
+Ebbw Vale
+New Tredegar
+Monmouth
+CALDICOT
+Cwmbran
+Norwich
+Attleborough
+Wymondham
+Dereham
+Fakenham
+Walsingham
+Wells-next-the-Sea
+Melton Constable
+HOLT
+Sheringham
+Cromer
+North Walsham
+Great Yarmouth
+Lowestoft
+Beccles
+Bungay
+LONDON
+Oldham
+Ashton-under-Lyne
+HEYWOOD
+Rochdale
+Bacup
+Todmorden
+LITTLEBOROUGH
+Oxford
+Kidlington
+Chipping Norton
+Thame
+WALLINGFORD
+Didcot
+Wantage
+ABINGDON
+Banbury
+BAMPTON
+Burford
+CARTERTON
+WOODSTOCK
+Bicester
+Witney
+Chinnor
+WATLINGTON
+PAISLEY
+Renfrew
+Johnstone
+BISHOPTON
+Erskine
+Bridge of Weir
+Lochwinnoch
+Kilmacolm
+Port Glasgow
+Greenock
+Skelmorlie
+Wemyss Bay
+Gourock
+Isle of Bute
+Tighnabruaich
+Colintraive
+Dunoon
+Cairndow
+Campbeltown
+TARBERT
+Lochgilphead
+Inveraray
+Dalmally
+Oban
+Taynuilt
+Bridge of Orchy
+Appin
+ISLE OF GIGHA
+ISLE OF ISLAY
+ISLE OF JURA
+ISLE OF COLONSAY
+Isle of Mull
+ISLE OF IONA
+ISLE OF TIREE
+ISLE OF COLL
+Peterborough
+STAMFORD
+BOURNE
+SPALDING
+Wisbech
+MARCH
+Chatteris
+ST. NEOTS
+BOSTON
+Spilsby
+Skegness
+Huntingdon
+ST. IVES
+King's Lynn
+SANDRINGHAM
+Hunstanton
+Swaffham
+Downham Market
+PERTH
+Auchterarder
+Crieff
+Dunkeld
+Pitlochry
+BLAIRGOWRIE
+ABERFELDY
+Dalwhinnie
+Newtonmore
+Kingussie
+Aviemore
+Carrbridge
+Boat of Garten
+Nethy Bridge
+Grantown-on-Spey
+Corrour
+ROY BRIDGE
+Fort Augustus
+FORT WILLIAM
+Spean Bridge
+Invergarry
+Acharacle
+Glenfinnan
+Lochailort
+Arisaig
+Mallaig
+ISLE OF EIGG
+ISLE OF RUM
+ISLE OF CANNA
+Ballachulish
+Kinlochleven
+Plymouth
+Torpoint
+Saltash
+Looe
+Liskeard
+LAUNCESTON
+LIFTON
+CALLINGTON
+Calstock
+Gunnislake
+TAVISTOCK
+YELVERTON
+Ivybridge
+Lostwithiel
+Fowey
+PAR
+ST. AUSTELL
+Wadebridge
+Padstow
+Port Isaac
+Bodmin
+Camelford
+Delabole
+Tintagel
+Boscastle
+Portsmouth
+Southsea
+Waterlooville
+Havant
+Rowland's Castle
+Emsworth
+Hayling Island
+Gosport
+Lee-on-the-Solent
+Fareham
+Chichester
+Bognor Regis
+NEWPORT
+YARMOUTH
+Cowes
+East Cowes
+Ryde
+SEAVIEW
+Bembridge
+Sandown
+Shanklin
+Ventnor
+Totland Bay
+FRESHWATER
+PRESTON
+Chorley
+Southport
+LEYLAND
+READING
+Henley-on-Thames
+Bracknell
+NEWBURY
+Hungerford
+Thatcham
+Basingstoke
+Tadley
+HOOK
+WHITCHURCH
+Wokingham
+Crowthorne
+REDHILL
+Reigate
+Betchworth
+Dorking
+GATWICK
+Horley
+LINGFIELD
+Oxted
+Godstone
+Crawley
+Horsham
+Billingshurst
+Burgess Hill
+Haywards Heath
+Forest Row
+East Grinstead
+Pulborough
+Romford
+Dagenham
+Hornchurch
+RAINHAM
+Upminster
+South Ockendon
+Grays
+Tilbury
+Purfleet
+Sheffield
+Dronfield
+HOPE VALLEY
+Chesterfield
+Rotherham
+Mexborough
+Barnsley
+Worksop
+Swansea
+Neath
+Port Talbot
+Llanelli
+Burry Port
+Ferryside
+Kidwelly
+Ammanford
+Llandeilo
+Llangadog
+Llanwrda
+Llandovery
+Carmarthen
+Whitland
+Llanfyrnach
+Glogue
+Boncath
+Newcastle Emlyn
+PENCADER
+Llanybydder
+Crymych
+NEWPORT
+CARDIGAN
+Llandysul
+New Quay
+Aberaeron
+LLANARTH
+Lampeter
+Haverfordwest
+Clarbeston Road
+Goodwick
+Fishguard
+Clynderwen
+NARBERTH
+Kilgetty
+Saundersfoot
+Tenby
+PEMBROKE
+Pembroke Dock
+Milford Haven
+LONDON
+Stevenage
+Knebworth
+Hitchin
+LETCHWORTH GARDEN CITY
+Baldock
+ROYSTON
+Buntingford
+Much Hadham
+WARE
+Hertford
+Arlesey
+Henlow
+SHEFFORD
+Biggleswade
+SANDY
+Stockport
+CHEADLE
+Alderley Edge
+Wilmslow
+Macclesfield
+Glossop
+HYDE
+Stalybridge
+Dukinfield
+Buxton
+HIGH PEAK
+Iver
+Slough
+WINDSOR
+ASCOT
+Maidenhead
+MARLOW
+BOURNE END
+Gerrards Cross
+SUTTON
+Morden
+Carshalton
+WALLINGTON
+Banstead
+Swindon
+Faringdon
+MARLBOROUGH
+Pewsey
+Devizes
+Calne
+Melksham
+Corsham
+Chippenham
+Malmesbury
+Southampton
+STOCKBRIDGE
+Winchester
+ALRESFORD
+LYNDHURST
+Lymington
+Brockenhurst
+Eastleigh
+Romsey
+Salisbury
+Fordingbridge
+Shaftesbury
+GILLINGHAM
+Tidworth
+ANDOVER
+SUNDERLAND
+Seaham
+Peterlee
+Westcliff-on-Sea
+Southend-on-Sea
+Rochford
+Hockley
+RAYLEIGH
+BENFLEET
+Canvey Island
+Leigh-on-Sea
+Wickford
+Basildon
+Stanford-le-Hope
+Stoke-on-Trent
+NEWCASTLE
+LEEK
+Uttoxeter
+STONE
+Stafford
+LONDON
+Shrewsbury
+Church Stretton
+BUCKNELL
+Craven Arms
+Lydbury North
+Ludlow
+BISHOPS CASTLE
+Oswestry
+ELLESMERE
+WHITCHURCH
+MALPAS
+MONTGOMERY
+NEWTOWN
+Caersws
+Llandinam
+Llanidloes
+Llanbrynmair
+Machynlleth
+Welshpool
+Llanfechain
+Llanfyllin
+LLANSANTFFRAID
+Llanymynech
+Meifod
+Aberystwyth
+Llanon
+Llanrhystud
+Borth
+BOW STREET
+TALYBONT
+Tregaron
+Ystrad Meurig
+Taunton
+Bridgwater
+Burnham-on-Sea
+HIGHBRIDGE
+Langport
+Somerton
+Martock
+South Petherton
+Stoke-sub-Hamdon
+Montacute
+Merriott
+HINTON ST. GEORGE
+Crewkerne
+Ilminster
+CHARD
+WELLINGTON
+Dulverton
+Watchet
+Minehead
+Galashiels
+Lauder
+GORDON
+Earlston
+KELSO
+MELROSE
+SELKIRK
+Jedburgh
+Hawick
+Newcastleton
+Duns
+Coldstream
+Cornhill-on-Tweed
+Mindrum
+Cockburnspath
+Eyemouth
+Berwick-upon-Tweed
+Telford
+Market Drayton
+NEWPORT
+Shifnal
+Broseley
+Much Wenlock
+TUNBRIDGE WELLS
+Wadhurst
+Crowborough
+Hartfield
+EDENBRIDGE
+Tonbridge
+Sevenoaks
+Westerham
+CRANBROOK
+Etchingham
+MAYFIELD
+HEATHFIELD
+Uckfield
+ASHFORD
+New Romney
+Romney Marsh
+Tenterden
+RYE
+Robertsbridge
+BATTLE
+Hastings
+Winchelsea
+ST. LEONARDS-ON-SEA
+Bexhill-on-Sea
+Torquay
+Paignton
+Brixham
+DARTMOUTH
+Kingsbridge
+Salcombe
+Totnes
+South Brent
+Buckfastleigh
+Newton Abbot
+Teignmouth
+Truro
+ST. AGNES
+Perranporth
+Newquay
+ST. COLUMB
+PENRYN
+FALMOUTH
+Helston
+Camborne
+Redruth
+Marazion
+Penzance
+Isles of Scilly
+ST. IVES
+Hayle
+Middlesbrough
+Redcar
+Saltburn-by-the-Sea
+Guisborough
+Yarm
+Stockton-on-Tees
+Billingham
+Hartlepool
+WINGATE
+Trimdon Station
+Twickenham
+Hounslow
+Isleworth
+Brentford
+RICHMOND
+Teddington
+HAMPTON
+Feltham
+ASHFORD
+Sunbury-on-Thames
+Shepperton
+Staines-upon-Thames[11]
+Egham
+Southall
+HAYES
+Northolt
+Greenford
+West Drayton
+Uxbridge
+LONDON
+Warrington
+Frodsham
+Runcorn
+Widnes
+ST. HELENS
+Newton-le-Willows
+Lymm
+Altrincham
+Knutsford
+LONDON
+Rickmansworth
+Kings Langley
+Abbots Langley
+Borehamwood
+Radlett
+Watford
+Bushey
+Wakefield
+Ossett
+NORMANTON
+Pontefract
+Castleford
+Knottingley
+Dewsbury
+Mirfield
+Liversedge
+Heckmondwike
+Batley
+Wigan
+LEIGH
+Skelmersdale
+Worcester
+DROITWICH
+Pershore
+Evesham
+BROADWAY
+MALVERN
+Tenbury Wells
+Walsall
+Burntwood
+Wednesbury
+Cannock
+Lichfield
+Rugeley
+Wolverhampton
+Willenhall
+Bilston
+Bridgnorth
+York
+Thirsk
+Selby
+SCARBOROUGH
+Filey
+Bridlington
+MALTON
+PICKERING
+Whitby
+Driffield
+Shetland
+
+
